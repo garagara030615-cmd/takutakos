@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TAKU TACOS PARLOR | 鹿屋唯一の本格メキシカン・タコスバー【大隅半島】</title>
+<meta name="description" content="鹿児島県鹿屋市の夜に、本場メキシコの味が来た。大隅半島で唯一の本格タコス＆メキシカンバー「TAKU TACOS PARLOR」。営業19:00〜0:00。鹿屋でタコス・メキシカン料理を探しているなら、ここしかない。">
+<meta property="og:title" content="TAKU TACOS PARLOR | 鹿屋の夜に本場メキシカン">
+<meta property="og:description" content="大隅半島唯一のタコス専門バー。夜19時〜深夜0時。鹿屋市本町5-6。">
+<meta property="og:type" content="restaurant">
+<meta name="keywords" content="鹿屋 タコス, 鹿屋 メキシカン, 大隅半島 メキシコ料理, 鹿屋 夜ご飯, 鹿屋 バー, 鹿屋 二次会, タクタコスパーラー">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --black: #0a0a0a;
+    --charcoal: #141414;
+    --dark: #1c1c1c;
+    --gold: #c9a84c;
+    --gold-light: #e8c97e;
+    --red: #b01c1c;
+    --white: #f5f0e8;
+    --gray: #888;
+    --font-en: 'Oswald', sans-serif;
+    --font-ja: 'Noto Sans JP', sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: var(--font-ja);
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ──── HERO ──── */
+  .hero {
+    position: relative;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    padding: 2rem;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background: url('taku1.jpg') center/cover no-repeat;
+    filter: brightness(0.35);
+    z-index: 0;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(10,10,10,0.2) 0%, rgba(10,10,10,0.8) 100%);
+    z-index: 1;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 780px;
+  }
+
+  .hero-eyebrow {
+    font-family: var(--font-en);
+    font-size: clamp(0.75rem, 2vw, 0.9rem);
+    letter-spacing: 0.3em;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 1.2rem;
+  }
+
+  .hero-title {
+    font-family: var(--font-en);
+    font-size: clamp(3rem, 12vw, 7rem);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 0.9;
+    text-transform: uppercase;
+    color: var(--white);
+    margin-bottom: 0.6rem;
+  }
+
+  .hero-title span {
+    color: var(--gold);
+  }
+
+  .hero-sub {
+    font-family: var(--font-en);
+    font-size: clamp(1rem, 3vw, 1.5rem);
+    letter-spacing: 0.2em;
+    color: var(--white);
+    opacity: 0.85;
+    margin-bottom: 1.8rem;
+  }
+
+  .hero-tagline {
+    font-size: clamp(0.95rem, 2.2vw, 1.15rem);
+    color: var(--white);
+    opacity: 0.9;
+    margin-bottom: 2.5rem;
+    line-height: 1.9;
+  }
+
+  .skull-divider {
+    font-size: 1.4rem;
+    margin-bottom: 2rem;
+    opacity: 0.6;
+    letter-spacing: 0.5rem;
+  }
+
+  .btn-primary {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--black);
+    font-family: var(--font-en);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s;
+  }
+
+  .btn-primary:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+  }
+
+  .btn-secondary {
+    display: inline-block;
+    border: 1px solid var(--gold);
+    color: var(--gold);
+    font-family: var(--font-en);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    margin-left: 1rem;
+    transition: background 0.2s, color 0.2s;
+  }
+
+  .btn-secondary:hover {
+    background: var(--gold);
+    color: var(--black);
+  }
+
+  .hero-scroll {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    color: var(--gold);
+    font-family: var(--font-en);
+    font-size: 0.7rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    opacity: 0.6;
+    animation: bounce 2s infinite;
+  }
+
+  @keyframes bounce {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(6px); }
+  }
+
+  /* ──── SECTION BASE ──── */
+  section { padding: clamp(4rem, 10vw, 8rem) clamp(1.5rem, 5vw, 4rem); }
+
+  .section-inner {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-family: var(--font-en);
+    font-size: 0.75rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--gold);
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .section-title {
+    font-family: var(--font-en);
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1.1;
+    text-transform: uppercase;
+    color: var(--white);
+    margin-bottom: 1.5rem;
+  }
+
+  .section-title em {
+    color: var(--gold);
+    font-style: normal;
+  }
+
+  .gold-line {
+    width: 60px;
+    height: 2px;
+    background: var(--gold);
+    margin-bottom: 2rem;
+  }
+
+  /* ──── ABOUT ──── */
+  .about {
+    background: var(--charcoal);
+  }
+
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .about-img {
+    width: 100%;
+    aspect-ratio: 4/5;
+    object-fit: cover;
+    filter: grayscale(20%);
+  }
+
+  .about-body p {
+    font-size: 1.05rem;
+    color: rgba(245,240,232,0.85);
+    margin-bottom: 1.2rem;
+    line-height: 1.9;
+  }
+
+  .about-body strong {
+    color: var(--gold);
+  }
+
+  /* ──── FEATURES ──── */
+  .features {
+    background: var(--dark);
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2px;
+    margin-top: 3rem;
+  }
+
+  .feature-card {
+    background: var(--charcoal);
+    padding: 2.5rem 2rem;
+    border-top: 2px solid var(--gold);
+  }
+
+  .feature-icon {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    display: block;
+  }
+
+  .feature-title {
+    font-family: var(--font-en);
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.8rem;
+  }
+
+  .feature-desc {
+    font-size: 0.95rem;
+    color: rgba(245,240,232,0.8);
+    line-height: 1.8;
+  }
+
+  /* ──── MENU TEASER ──── */
+  .menu {
+    background: var(--black);
+  }
+
+  .menu-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .menu-img-wrap {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .menu-img-wrap img {
+    width: 100%;
+    aspect-ratio: 4/3;
+    object-fit: cover;
+    transition: transform 0.4s;
+    display: block;
+  }
+
+  .menu-img-wrap:hover img {
+    transform: scale(1.04);
+  }
+
+  .menu-label {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(10,10,10,0.75);
+    backdrop-filter: blur(4px);
+    padding: 1rem 1.2rem;
+    font-family: var(--font-en);
+    font-size: 1.1rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .menu-note {
+    font-size: 0.9rem;
+    color: rgba(245,240,232,0.6);
+    margin-top: 2rem;
+    text-align: center;
+  }
+
+  /* ──── SCENE ──── */
+  .scene {
+    background: var(--charcoal);
+  }
+
+  .scene-list {
+    list-style: none;
+    margin-top: 2.5rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .scene-list li {
+    border: 1px solid rgba(201,168,76,0.3);
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 0.95rem;
+    color: rgba(245,240,232,0.85);
+    line-height: 1.7;
+  }
+
+  .scene-list li span {
+    display: block;
+    font-size: 1.6rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .scene-list li strong {
+    display: block;
+    font-family: var(--font-en);
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+  }
+
+  /* ──── CONCEPT ──── */
+  .concept {
+    background: var(--dark);
+    text-align: center;
+  }
+
+  .concept-quote {
+    font-size: clamp(1.3rem, 4vw, 2rem);
+    font-weight: 700;
+    line-height: 1.7;
+    color: var(--white);
+    max-width: 700px;
+    margin: 0 auto 2rem;
+  }
+
+  .concept-quote em {
+    color: var(--gold);
+    font-style: normal;
+    display: block;
+  }
+
+  .concept-body {
+    max-width: 620px;
+    margin: 0 auto;
+    font-size: 1rem;
+    color: rgba(245,240,232,0.8);
+    line-height: 1.9;
+  }
+
+  /* ──── INFO ──── */
+  .info {
+    background: var(--charcoal);
+  }
+
+  .info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+  }
+
+  .info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+  }
+
+  .info-table tr {
+    border-bottom: 1px solid rgba(201,168,76,0.15);
+  }
+
+  .info-table th {
+    font-family: var(--font-en);
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    padding: 0.9rem 0;
+    text-align: left;
+    width: 38%;
+    vertical-align: top;
+  }
+
+  .info-table td {
+    font-size: 0.95rem;
+    color: rgba(245,240,232,0.85);
+    padding: 0.9rem 0;
+    line-height: 1.7;
+  }
+
+  .info-table td a {
+    color: var(--gold);
+    text-decoration: none;
+  }
+
+  .info-map {
+    width: 100%;
+    height: 280px;
+    border: 1px solid rgba(201,168,76,0.2);
+    filter: grayscale(80%) invert(5%);
+  }
+
+  /* ──── CTA ──── */
+  .cta {
+    background: var(--black);
+    text-align: center;
+    padding: clamp(5rem, 12vw, 10rem) clamp(1.5rem, 5vw, 4rem);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta::before {
+    content: '☠';
+    position: absolute;
+    font-size: 28rem;
+    opacity: 0.03;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    line-height: 1;
+  }
+
+  .cta-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .cta-title {
+    font-family: var(--font-en);
+    font-size: clamp(2rem, 7vw, 4rem);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--white);
+    margin-bottom: 0.5rem;
+    line-height: 1.1;
+  }
+
+  .cta-title span {
+    color: var(--gold);
+  }
+
+  .cta-sub {
+    font-size: 1rem;
+    color: rgba(245,240,232,0.7);
+    margin-bottom: 2.5rem;
+    line-height: 1.9;
+  }
+
+  .btn-ig {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    background: linear-gradient(135deg, #833ab4, #fd1d1d, #fcb045);
+    color: #fff;
+    font-family: var(--font-en);
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    transition: opacity 0.2s, transform 0.2s;
+    border: none;
+    cursor: pointer;
+  }
+
+  .btn-ig:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+  }
+
+  .ig-icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  /* ──── FOOTER ──── */
+  footer {
+    background: #000;
+    text-align: center;
+    padding: 2.5rem 1.5rem;
+    font-family: var(--font-en);
+    font-size: 0.75rem;
+    letter-spacing: 0.2em;
+    color: rgba(245,240,232,0.3);
+    text-transform: uppercase;
+  }
+
+  footer a {
+    color: var(--gold);
+    text-decoration: none;
+    opacity: 0.7;
+  }
+
+  /* ──── RESPONSIVE ──── */
+  @media (max-width: 700px) {
+    .about-grid, .info-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .menu-grid { grid-template-columns: 1fr; }
+    .btn-secondary { margin-left: 0; margin-top: 0.8rem; display: block; text-align: center; }
+    .hero .btn-secondary { display: inline-block; margin-left: 0; margin-top: 1rem; }
+    .hero-btns { display: flex; flex-direction: column; align-items: center; gap: 0.8rem; }
+    .hero-btns .btn-secondary { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── HERO ── -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">大隅半島唯一の本格メキシカン ── Kanoya City, Kagoshima</p>
+    <h1 class="hero-title">TAKU<br><span>TACOS</span><br>PARLOR</h1>
+    <p class="hero-sub">タクタコスパーラー</p>
+    <div class="skull-divider">☠ ☠ ☠</div>
+    <p class="hero-tagline">
+      夜の鹿屋に、本場の香りと、少しの刺激を。<br>
+      19:00 — 0:00 ／ 鹿屋市本町5-6
+    </p>
+    <div class="hero-btns">
+      <a href="https://www.instagram.com/taku_tacos/" target="_blank" rel="noopener" class="btn-primary">Instagramをフォロー</a>
+      <a href="#info" class="btn-secondary">アクセス・営業情報</a>
+    </div>
+  </div>
+  <div class="hero-scroll">scroll ↓</div>
+</section>
+
+
+<!-- ── ABOUT ── -->
+<section class="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <img src="taku3.jpg" alt="TAKU TACOS PARLOR 外観" class="about-img" loading="lazy">
+      <div class="about-body">
+        <span class="section-label">About</span>
+        <h2 class="section-title">鹿屋で、<br><em>本物の</em><br>タコスを。</h2>
+        <div class="gold-line"></div>
+        <p>
+          鹿児島県鹿屋市。自衛隊の街として知られる大隅半島のこの町に、
+          ちょっと異色な空間があります。<br>
+          <strong>「TAKU TACOS PARLOR」</strong>── 大隅半島でただひとつの、本格メキシカンバー。
+        </p>
+        <p>
+          ドクロのデコレーションが並ぶ店内は、初めて入る前は少し怖いかもしれません。
+          でも店を仕切るのは、話しかけてきたら絶対に笑顔で返してくれる店主・タク。
+          <strong>コワモテだけど、誰よりもフレンドリー。</strong>
+        </p>
+        <p>
+          本場の味と、この街らしいアットホームな雰囲気が同居する、
+          鹿屋の夜のかくし玉。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── FEATURES ── -->
+<section class="features">
+  <div class="section-inner">
+    <span class="section-label">Why Taku Tacos</span>
+    <h2 class="section-title">ここにしか<br>ない<em>理由</em></h2>
+    <div class="gold-line"></div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <span class="feature-icon">🌮</span>
+        <p class="feature-title">大隅半島唯一の本格タコス</p>
+        <p class="feature-desc">
+          メキシカン専門店が存在しないこのエリアで、
+          本場の製法と食材にこだわったタコスを提供。
+          「鹿屋でメキシカンを食べたい」ならここしかない。
+        </p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">💀</span>
+        <p class="feature-title">唯一無二のドクロ空間</p>
+        <p class="feature-desc">
+          壁から棚まで、スカルモチーフで統一された
+          インパクト抜群のインテリア。
+          SNS映えはもちろん、夜の非日常感を演出。
+        </p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🍺</span>
+        <p class="feature-title">メキシコビール＆ジントニック</p>
+        <p class="feature-desc">
+          コロナやモデロなどのメキシコビール、
+          本格ジントニックも常備。
+          タコスと合わせれば、気分はもうメキシコ。
+        </p>
+      </div>
+      <div class="feature-card">
+        <span class="feature-icon">🕙</span>
+        <p class="feature-title">夜19時〜深夜0時</p>
+        <p class="feature-desc">
+          ディナーの〆にも、二次会にも使えるナイトタイム営業。
+          仕事帰りや飲み会の後にふらっと立ち寄れる
+          大人の夜の寄り道スポット。
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── MENU TEASER ── -->
+<section class="menu">
+  <div class="section-inner">
+    <span class="section-label">Menu</span>
+    <h2 class="section-title">食べてみれば、<br><em>わかる。</em></h2>
+    <div class="gold-line"></div>
+    <p style="color: rgba(245,240,232,0.8); font-size: 1rem; line-height: 1.9; max-width: 580px;">
+      メキシコのソウルフード、タコス。
+      その奥深い味わいと、クリスピーな食感の虜になるのは時間の問題です。
+    </p>
+    <div class="menu-grid">
+      <div class="menu-img-wrap">
+        <img src="taku2.jpg" alt="TAKU TACOS PARLOR メニュー タコス" loading="lazy">
+        <div class="menu-label">Tacos ── 本格タコス</div>
+      </div>
+      <div class="menu-img-wrap">
+        <img src="taku4.jpg" alt="TAKU TACOS PARLOR ドリンク" loading="lazy">
+        <div class="menu-label">Drinks ── メキシコビール・ジントニック</div>
+      </div>
+    </div>
+    <p class="menu-note">※メニュー・価格の詳細はInstagramまたは直接ご来店にてご確認ください</p>
+  </div>
+</section>
+
+
+<!-- ── SCENE ── -->
+<section class="scene">
+  <div class="section-inner">
+    <span class="section-label">How to Use</span>
+    <h2 class="section-title">こんな夜に、<br><em>来てほしい</em></h2>
+    <div class="gold-line"></div>
+    <ul class="scene-list">
+      <li>
+        <span>🍽️</span>
+        <strong>Dinner</strong>
+        ちょっと違う夜ご飯を食べたい。いつもの居酒屋に飽きたとき。
+      </li>
+      <li>
+        <span>🎉</span>
+        <strong>After Party</strong>
+        飲み会の二次会。打ち上げの〆にタコスとメキシコビールで締める。
+      </li>
+      <li>
+        <span>👫</span>
+        <strong>Date Night</strong>
+        ちょっと変わったデートに。インスタ映えする空間で特別な夜を。
+      </li>
+      <li>
+        <span>👥</span>
+        <strong>Friends Night</strong>
+        友達と気の向くままに夜出かけたいとき。フラッと来てほしい。
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- ── CONCEPT ── -->
+<section class="concept">
+  <div class="section-inner">
+    <span class="section-label">From Taku</span>
+    <blockquote class="concept-quote">
+      「怖そうに見える？<br>
+      <em>入ってみたら、わかる。」</em>
+    </blockquote>
+    <p class="concept-body">
+      ドクロの内装に、無骨な雰囲気。最初はちょっと入りにくいかもしれない。<br>
+      でも、一度来てくれたら絶対にわかってもらえる。<br>
+      <br>
+      「また来たいな」と思わせる場所を、鹿屋に作りたかった。<br>
+      本場の味と、ちゃんとした会話と、忘れられない夜を。<br>
+      そのためだけに、今日も19時に店を開けます。
+    </p>
+  </div>
+</section>
+
+
+<!-- ── INFO ── -->
+<section class="info" id="info">
+  <div class="section-inner">
+    <span class="section-label">Access & Info</span>
+    <h2 class="section-title">店舗<em>情報</em></h2>
+    <div class="gold-line"></div>
+    <div class="info-grid">
+      <table class="info-table">
+        <tr>
+          <th>店名</th>
+          <td>TAKU TACOS PARLOR<br><small style="color:var(--gray); font-size:0.85rem;">タクタコスパーラー</small></td>
+        </tr>
+        <tr>
+          <th>住所</th>
+          <td>〒893-0001<br>鹿児島県鹿屋市本町5-6</td>
+        </tr>
+        <tr>
+          <th>営業時間</th>
+          <td>19:00 ── 0:00（深夜0時）</td>
+        </tr>
+        <tr>
+          <th>定休日</th>
+          <td>不定期<br><small style="color:var(--gray); font-size:0.85rem;">最新情報はInstagramで発信</small></td>
+        </tr>
+        <tr>
+          <th>Instagram</th>
+          <td><a href="https://www.instagram.com/taku_tacos/" target="_blank" rel="noopener">@taku_tacos</a></td>
+        </tr>
+        <tr>
+          <th>エリア</th>
+          <td>大隅半島 ── 鹿屋市中心部</td>
+        </tr>
+      </table>
+
+      <iframe
+        class="info-map"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1720.4!2d130.8524!3d31.3695!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDIyJzEwLjIiTiAxMzDCsDUxJzA4LjYiRQ!5e0!3m2!1sja!2sjp!4v1700000000000"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="TAKU TACOS PARLOR マップ">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+
+<!-- ── CTA ── -->
+<section class="cta">
+  <div class="cta-inner">
+    <p class="section-label" style="text-align:center;">Follow & Come Visit</p>
+    <h2 class="cta-title">今夜、<br><span>鹿屋で</span><br>タコスを食え。</h2>
+    <div class="gold-line" style="margin: 1.5rem auto;"></div>
+    <p class="cta-sub">
+      営業日・メニュー情報・新着はInstagramで随時発信中。<br>
+      まずはフォローして、今夜の「行こうかな」に備えておいて。
+    </p>
+    <a href="https://www.instagram.com/taku_tacos/" target="_blank" rel="noopener" class="btn-ig">
+      <svg class="ig-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+        <circle cx="12" cy="12" r="4"/>
+        <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
+      </svg>
+      @taku_tacos をフォロー
+    </a>
+  </div>
+</section>
+
+
+<!-- ── FOOTER ── -->
+<footer>
+  <p>☠ TAKU TACOS PARLOR ── 鹿児島県鹿屋市本町5-6 ── 19:00–0:00 ☠</p>
+  <p style="margin-top:0.5rem;">
+    <a href="https://www.instagram.com/taku_tacos/" target="_blank" rel="noopener">Instagram @taku_tacos</a>
+    &nbsp;|&nbsp; © TAKU TACOS PARLOR All rights reserved.
+  </p>
+</footer>
+
+</body>
+</html>
